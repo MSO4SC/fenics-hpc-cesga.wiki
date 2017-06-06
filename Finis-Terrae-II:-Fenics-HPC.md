@@ -1,9 +1,16 @@
 # Run **cube_demo** in Finis Terrae II
 ## 1. How to load Fenics-HPC:
 
+**GNU compiler**
 ```
 $ module purge
 $ module load gcc/5.3.0  impi/5.1 fenics-hpc/0.8.4
+```
+
+**INTEL compiler**
+```
+$ module purge
+$ module load intel/2016  impi/5.1 fenics-hpc/0.8.4
 ```
 
 ## 2. How to download and extract the demo
